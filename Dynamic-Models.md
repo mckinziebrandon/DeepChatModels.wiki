@@ -1,4 +1,13 @@
-```TODO: Make this readable for general audience. At present, this is where I'll be writing updates too big for the project cards.```
+## TODOs
+
+Roughly ordered by priority. 
+
+* Incorporate BLUE score into evaluation metrics. 
+* Attention mechanism for dynamic models (completed for legacy). 
+* Fix bugs in candidate sampling loss from scratch function. 
+* Remove redundancies in data name (data\_dir, name, ckpt\_dir, Constructor name). In theory, only one of these is needed in order to create all the others, so long as a strict naming convention is established.
+* Residual skip connections. 
+
 
 ## Architecture Goals
 
@@ -19,6 +28,16 @@ The following seem to provide the best performance:
     * State size: 512. Constrained by GPU memory capacity.
     * Number of layers: 2. 
     * Dropout rate: 0.1.
+
+### Massive Exploration of Neural Machine Translation Architectures
+
+Source:
+* [Paper](https://arxiv.org/abs/1703.03906)
+* [Repo](https://github.com/google/seq2seq)
+
+
+--------------------------------------------------------------------------------------------------------
+
 
 # Old Plots
 
