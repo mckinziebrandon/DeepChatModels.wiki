@@ -2,7 +2,7 @@
 
 Roughly ordered by priority. 
 
-* Incorporate BLUE score into evaluation metrics. 
+* Incorporate BLEU score into evaluation metrics. 
 * Attention mechanism for dynamic models (completed for legacy). 
 * Fix bugs in candidate sampling loss from scratch function. 
 * Remove redundancies in data name (data\_dir, name, ckpt\_dir, Constructor name). In theory, only one of these is needed in order to create all the others, so long as a strict naming convention is established.
