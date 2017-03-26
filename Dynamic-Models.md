@@ -7,6 +7,7 @@ Roughly ordered by priority.
 * Attention mechanism for dynamic models (completed for legacy). 
     * Bahdanau (additive) seems like best choice.
 * Incorporate BLEU score into evaluation metrics. 
+* Freeze a couple models to protobufs for website use.
 * Beam search. Good values:
     * Beam size: 10. 
     * Length penalty: 1.0.
