@@ -2,11 +2,19 @@
 
 Roughly ordered by priority. 
 
-* Incorporate BLEU score into evaluation metrics. 
+* Bidirectional encoders (not decoders) in dynamic model components.
+* Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
 * Attention mechanism for dynamic models (completed for legacy). 
+    * Bahdanau (additive) seems like best choice.
+* Incorporate BLEU score into evaluation metrics. 
+* Beam search. Good values:
+    * Beam size: 10. 
+    * Length penalty: 1.0.
 * Fix bugs in candidate sampling loss from scratch function. 
 * Remove redundancies in data name (data\_dir, name, ckpt\_dir, Constructor name). In theory, only one of these is needed in order to create all the others, so long as a strict naming convention is established.
 * Residual skip connections. 
+* Look into preprocessing techniques inside [Moses repository](https://github.com/moses-smt/mosesdecoder).
+* Implement PyTorch seq2seq models, since they look way easier (bc dynamic computation). 
 
 
 ## Architecture Goals
