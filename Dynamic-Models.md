@@ -6,10 +6,12 @@ Roughly ordered by priority.
     * This is much harder than it should be. Why? In one word: dynamic. 
     * Note to self: as hacky as it is, I think you could get this to work by just initiating a chat session as usual, and *then* freezing the model. Main error at present is that the dynamic decode graph structure isn't found in the saved meta graph. Just save a chat session as a meta graph and freeze that. Not the most elegant solution, but it only needs to be done once and then you have that frozen model forever.
 * Bidirectional encoders (not decoders) in dynamic model components.
+    * Need to make output shapes play nice with unidirectional encoders. Apparently not as simple as just calling concat.
 * Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
+    * Low prio for now because e.g. LSTMCell and GRUCell don't output the same types of objects, which is . . . saddening. 
 * Attention mechanism for dynamic models (completed for legacy). 
     * Bahdanau (additive) seems like best choice.
-* Incorporate BLEU score into evaluation metrics. 
+    * Update: fixed compilation issue (reverted to tf r.1.1 branch while they figure out the issue I posted). 
 * Beam search. Good values:
     * Beam size: 10. 
     * Length penalty: 1.0.
