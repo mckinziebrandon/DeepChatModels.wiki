@@ -3,6 +3,8 @@
 
 ### Getting Started with Heroku
 
+__@Ivan__: Unclear how much of the stuff below, if any, is part of the project right now. Could you update this doc describing how to use Heroku specifically for this project? 
+
 #### Useful Heroku commands
 
 1. `heroku logs` : access the logs for the app whose repository you are currently in.
