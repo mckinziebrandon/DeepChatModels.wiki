@@ -20,12 +20,14 @@
         Procfile.windows
     ```
 
-* Deployment:
+* [Deployment](https://devcenter.heroku.com/articles/getting-started-with-python#deploy-the-app):
     + Create app on Heroku, which creates a new git remote (check with `git remove -v`). To deploy push to heroku:
     ```
         heroku create
         git push heroku master
     ```
+    + Check that at least one instance of app is running: `heroku ps:scale web=1`
+    + Opening the app in a browser: `heroku open`
 
     
 
