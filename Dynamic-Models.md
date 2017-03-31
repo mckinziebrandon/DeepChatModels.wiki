@@ -8,8 +8,8 @@ Roughly ordered by priority.
         2. It is saved such that, after training, user can just do something like:
         `python3 main.py --unfreeze_previous`
     * Challenges:
-        1. Decoder graph structure is different for chat sessions.
-        2. Input pipeline currently handles decoding from raw user input, which is hard to freeze.
+        1. Decoder graph structure is different for chat sessions. There is no way to get around this in a static graph computation framework like tensorflow. First idea is to just rebuild the structure when freezing to be appropriate for chatting. Although, in _general_ that's not the most desirable design approach, I'm a bit constrained by the static nature of TF; might be the best (or only) way.
+        2. Input pipeline currently handles decoding from raw user input, which is hard to freeze. Under the hood, it just passes the raw input to a feed dict though. Should be easy to work with.
 * Bidirectional encoders (not decoders) in dynamic model components.
     * Need to make output shapes play nice with unidirectional encoders. Apparently not as simple as just calling concat.
 * Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
