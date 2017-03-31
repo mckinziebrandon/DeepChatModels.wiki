@@ -3,9 +3,13 @@
 Roughly ordered by priority. 
 
 * Freeze a couple models to protobufs for website use.
-    * This is much harder than it should be. Why? In one word: dynamic. 
-    * Note to self: as hacky as it is, I think you could get this to work by just initiating a chat session as usual, and *then* freezing the model. Main error at present is that the dynamic decode graph structure isn't found in the saved meta graph. Just save a chat session as a meta graph and freeze that. Not the most elegant solution, but it only needs to be done once and then you have that frozen model forever.
-    * Before doing the last-ditch suggestion above, you should just try a simplified version from start to end. Like a small linear model or something, with the focus being freezing it and reloading *only* the needed input nodes and output nodes, keeping the rest serialized/constant.
+    * Ideal interface/sequence for doing this:
+        1. Train a newly created bot. 
+        2. It is saved such that, after training, user can just do something like:
+        `python3 main.py --unfreeze_previous`
+    * Challenges:
+        1. Decoder graph structure is different for chat sessions.
+        2. Input pipeline currently handles decoding from raw user input, which is hard to freeze.
 * Bidirectional encoders (not decoders) in dynamic model components.
     * Need to make output shapes play nice with unidirectional encoders. Apparently not as simple as just calling concat.
 * Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
