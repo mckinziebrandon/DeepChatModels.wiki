@@ -3,7 +3,37 @@
 
 ### Getting Started with Heroku
 
+#### Tutorial Overview
+
+* Setup: 
+    * Clone the tutorial repo: ```git clone https://github.com/heroku/python-getting-started.git```
+    * Contents (ls output): 
+    ```
+        gettingstarted
+        hello
+        Procfile
+        app.json
+        README.md
+        manage.py
+        requirements.txt
+        runtime.txt
+        Procfile.windows
+    ```
+
+* Deployment:
+    + Create app on Heroku, which creates a new git remote (check with `git remove -v`). To deploy push to heroku:
+    ```
+        heroku create
+        git push heroku master
+    ```
+
+    
+
+
+
+----------------
 __@Ivan__: Unclear how much of the stuff below, if any, is part of the project right now. Could you update this doc describing how to use Heroku specifically for this project? 
+-----------------
 
 #### Useful Heroku commands
 
