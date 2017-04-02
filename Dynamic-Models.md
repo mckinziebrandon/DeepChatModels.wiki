@@ -1,7 +1,10 @@
 ## TODOs
 
 Roughly ordered by priority. 
-
+* Loading pretrained models should be a lot easier. Currently, the user needs to be careful to specify the hyperparameters of the pretrained model (so it matches with the loaded pretrained model), but that shouldn't be necessary. It should be as easy as something like 
+```
+./main.py --load_pretrained reddit
+```
 * Freeze a couple models to protobufs for website use.
     * Ideal interface/sequence for doing this:
         1. Train a newly created bot. 
