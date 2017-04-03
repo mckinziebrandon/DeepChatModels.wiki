@@ -1,6 +1,7 @@
 ## Misc. Plots 
 
-![](http://imgur.com/UiwaAtS)
+![bidi_vs_uni](http://i.imgur.com/UiwaAtS.png)
+
 
 
 ## TODOs
