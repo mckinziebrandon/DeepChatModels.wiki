@@ -1,7 +1,7 @@
 ## TODOs
 
 Roughly ordered by priority. 
-* Loading pretrained models should be a lot easier. Currently, the user needs to be careful to specify the hyperparameters of the pretrained model (so it matches with the loaded pretrained model), but that shouldn't be necessary. It should be as easy as something like 
+* [__COMPLETED__] Loading pretrained models should be a lot easier. Currently, the user needs to be careful to specify the hyperparameters of the pretrained model (so it matches with the loaded pretrained model), but that shouldn't be necessary. It should be as easy as something like 
 ```
 ./main.py --load_pretrained reddit
 ```
@@ -13,7 +13,7 @@ Roughly ordered by priority.
     * Challenges:
         1. Decoder graph structure is different for chat sessions. There is no way to get around this in a static graph computation framework like tensorflow. First idea is to just rebuild the structure when freezing to be appropriate for chatting. Although, in _general_ that's not the most desirable design approach, I'm a bit constrained by the static nature of TF; might be the best (or only) way.
         2. Input pipeline currently handles decoding from raw user input, which is hard to freeze. Under the hood, it just passes the raw input to a feed dict though. Should be easy to work with.
-* Bidirectional encoders (not decoders) in dynamic model components.
+* [__COMPLETED__] Bidirectional encoders (not decoders) in dynamic model components.
     * Need to make output shapes play nice with unidirectional encoders. Apparently not as simple as just calling concat.
 * Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
     * Low prio for now because e.g. LSTMCell and GRUCell don't output the same types of objects, which is . . . saddening. 
@@ -24,7 +24,7 @@ Roughly ordered by priority.
     * Beam size: 10. 
     * Length penalty: 1.0.
 * Fix bugs in candidate sampling loss from scratch function. 
-* Remove redundancies in data name (data\_dir, name, ckpt\_dir, Constructor name). In theory, only one of these is needed in order to create all the others, so long as a strict naming convention is established.
+* [__COMPLETED__ (abstracted from user)] Remove redundancies in data name (data\_dir, name, ckpt\_dir, Constructor name). In theory, only one of these is needed in order to create all the others, so long as a strict naming convention is established.
 * Residual skip connections. 
 * Look into preprocessing techniques inside [Moses repository](https://github.com/moses-smt/mosesdecoder).
 * Implement PyTorch seq2seq models, since they look way easier (bc dynamic computation). 
