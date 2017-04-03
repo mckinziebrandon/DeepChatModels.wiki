@@ -1,3 +1,8 @@
+## Misc. Plots 
+
+![](http://imgur.com/UiwaAtS)
+
+
 ## TODOs
 
 Roughly ordered by priority. 
