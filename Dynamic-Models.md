@@ -5,6 +5,10 @@ Roughly ordered by priority.
 ```
 ./main.py --load_pretrained reddit
 ```
+* Deploy a bot on website. 
+    * Create a bot in the same way I currently load a pretrained model. 
+    * Restructure (or just create a new) method(s) for conversation such that the ideal interface of `response = bot(sentence)` is realized. 
+    * Implement this within the chat files for the website.
 * Freeze a couple models to protobufs for website use.
     * Ideal interface/sequence for doing this:
         1. Train a newly created bot. 
