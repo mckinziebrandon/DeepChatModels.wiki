@@ -1,5 +1,5 @@
 __Table of Contents
-* [Misc. Plots](#misc.-plots)
+* [Misc. Plots](#misc-plots)
 * [TODOS](#todos)
 
 ## Misc. Plots 
