@@ -16,11 +16,11 @@ Roughly ordered by priority.
 ```
 ./main.py --load_pretrained reddit
 ```
-* [__COMPLETED__(!!!!)] Deploy a bot on website. 
+* Deploy a bot on website. 
     * [__COMPLETED__] Create a bot in the same way I currently load a pretrained model. 
     * [__COMPLETED__]  Restructure (or just create a new) method(s) for conversation such that the ideal interface of `response = bot(sentence)` is realized. 
     * [__COMPLETED__] Implement this within the chat files for the website.
-* Freeze a couple models to protobufs for website use.
+*  [__COMPLETED__(!!!!)] Freeze a couple models to protobufs for website use.
     * Ideal interface/sequence for doing this:
         1. Train a newly created bot. 
         2. It is saved such that, after training, user can just do something like:
