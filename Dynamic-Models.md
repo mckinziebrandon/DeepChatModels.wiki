@@ -1,6 +1,7 @@
 __Table of Contents
 * [Misc. Plots](#misc-plots)
 * [TODOS](#todos)
+* [Old Plots](#old-plots)
 
 ## Misc. Plots 
 
