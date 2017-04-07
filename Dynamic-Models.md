@@ -31,7 +31,8 @@ Roughly ordered by priority.
 * [__COMPLETED__] Bidirectional encoders (not decoders) in dynamic model components.
     * Need to make output shapes play nice with unidirectional encoders. Apparently not as simple as just calling concat.
 * Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
-    * Low prio for now because e.g. LSTMCell and GRUCell don't output the same types of objects, which is . . . saddening. 
+    * [__COMPLETED__] Low prio for now because e.g. LSTMCell and GRUCell don't output the same types of objects, which is . . . saddening. 
+    * Add support for a larger variety of cells other than the current: multi-layer uni-/bi-directional LSTM/GRU cells. 
 * Attention mechanism for dynamic models (completed for legacy). 
     * Bahdanau (additive) seems like best choice.
     * Update: fixed compilation issue (reverted to tf r.1.1 branch while they figure out the issue I posted). 
