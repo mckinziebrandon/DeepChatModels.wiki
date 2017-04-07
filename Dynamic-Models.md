@@ -1,4 +1,4 @@
-__Table of Contents
+__Table of Contents__
 * [Misc. Plots](#misc-plots)
 * [TODOS](#todos)
 * [Old Plots](#old-plots)
