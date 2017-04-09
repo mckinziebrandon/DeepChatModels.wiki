@@ -12,6 +12,11 @@ __Table of Contents__
 ## TODOs
 
 Roughly ordered by priority. 
+* Attention mechanism for dynamic models (completed for legacy). 
+    * Bahdanau (additive) seems like best choice.
+    * Update: fixed compilation issue (reverted to tf r.1.1 branch while they figure out the issue I posted). 
+* Make it easier to group evaluation plots (e.g. gradients of encoder only). Right now they are only partitioned into a few groups, which can get quite large for complicated models.
+* Generalize structural issues related to different RNNCell outputs.
 * [__COMPLETED__] Loading pretrained models should be a lot easier. Currently, the user needs to be careful to specify the hyperparameters of the pretrained model (so it matches with the loaded pretrained model), but that shouldn't be necessary. It should be as easy as something like 
 ```
 ./main.py --load_pretrained reddit
@@ -33,9 +38,6 @@ Roughly ordered by priority.
 * Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
     * [__COMPLETED__] Low prio for now because e.g. LSTMCell and GRUCell don't output the same types of objects, which is . . . saddening. 
     * Add support for a larger variety of cells other than the current: multi-layer uni-/bi-directional LSTM/GRU cells. 
-* Attention mechanism for dynamic models (completed for legacy). 
-    * Bahdanau (additive) seems like best choice.
-    * Update: fixed compilation issue (reverted to tf r.1.1 branch while they figure out the issue I posted). 
 * Beam search. Good values:
     * Beam size: 10. 
     * Length penalty: 1.0.
