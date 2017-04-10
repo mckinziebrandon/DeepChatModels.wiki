@@ -1,13 +1,7 @@
 __Table of Contents__
-* [Misc. Plots](#misc-plots)
 * [TODOS](#todos)
+* [Misc. Plots](#misc-plots)
 * [Old Plots](#old-plots)
-
-## Misc. Plots 
-
-![bidi_vs_uni](http://i.imgur.com/UiwaAtS.png)
-
-
 
 ## TODOs
 
@@ -16,7 +10,9 @@ Roughly ordered by priority.
     * Bahdanau (additive) seems like best choice.
     * Update: fixed compilation issue (reverted to tf r.1.1 branch while they figure out the issue I posted). 
 * Make it easier to group evaluation plots (e.g. gradients of encoder only). Right now they are only partitioned into a few groups, which can get quite large for complicated models.
-* Generalize structural issues related to different RNNCell outputs.
+
+* [_IMPROVED_] Generalize structural issues related to different RNNCell outputs.
+  
 * [__COMPLETED__] Loading pretrained models should be a lot easier. Currently, the user needs to be careful to specify the hyperparameters of the pretrained model (so it matches with the loaded pretrained model), but that shouldn't be necessary. It should be as easy as something like 
 ```
 ./main.py --load_pretrained reddit
@@ -46,6 +42,11 @@ Roughly ordered by priority.
 * Residual skip connections. 
 * Look into preprocessing techniques inside [Moses repository](https://github.com/moses-smt/mosesdecoder).
 * Implement PyTorch seq2seq models, since they look way easier (bc dynamic computation). 
+
+
+## Misc. Plots 
+
+![bidi_vs_uni](http://i.imgur.com/UiwaAtS.png)
 
 
 ## Architecture Goals
