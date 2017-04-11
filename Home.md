@@ -1,1 +1,1 @@
-Welcome to the DeepChatModels wiki!
+Welcome to the DeepChatModels wiki! See the sidebar for stuff.
