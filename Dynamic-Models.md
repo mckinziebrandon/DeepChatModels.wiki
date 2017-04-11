@@ -6,22 +6,22 @@ __Table of Contents__
 ## TODOs
 
 Roughly ordered by priority. 
-* Attention mechanism for dynamic models (completed for legacy). 
+- [ ] Attention mechanism for dynamic models (completed for legacy). 
     * Bahdanau (additive) seems like best choice.
     * Update: fixed compilation issue (reverted to tf r.1.1 branch while they figure out the issue I posted). 
-* Make it easier to group evaluation plots (e.g. gradients of encoder only). Right now they are only partitioned into a few groups, which can get quite large for complicated models.
+- [ ] Make it easier to group evaluation plots (e.g. gradients of encoder only). Right now they are only partitioned into a few groups, which can get quite large for complicated models.
 
-* [_IMPROVED_] Generalize structural issues related to different RNNCell outputs.
+- [ ] Generalize structural issues related to different RNNCell outputs.
   
-* [__COMPLETED__] Loading pretrained models should be a lot easier. Currently, the user needs to be careful to specify the hyperparameters of the pretrained model (so it matches with the loaded pretrained model), but that shouldn't be necessary. It should be as easy as something like 
+- [ ] Loading pretrained models should be a lot easier. Currently, the user needs to be careful to specify the hyperparameters of the pretrained model (so it matches with the loaded pretrained model), but that shouldn't be necessary. It should be as easy as something like 
 ```
 ./main.py --load_pretrained reddit
 ```
-* Deploy a bot on website. 
+- [ ] Deploy a bot on website. 
     * [__COMPLETED__] Create a bot in the same way I currently load a pretrained model. 
     * [__COMPLETED__]  Restructure (or just create a new) method(s) for conversation such that the ideal interface of `response = bot(sentence)` is realized. 
     * [__COMPLETED__] Implement this within the chat files for the website.
-*  [__COMPLETED__(!!!!)] Freeze a couple models to protobufs for website use.
+- [ ] Freeze a couple models to protobufs for website use.
     * Ideal interface/sequence for doing this:
         1. Train a newly created bot. 
         2. It is saved such that, after training, user can just do something like:
@@ -29,12 +29,12 @@ Roughly ordered by priority.
     * Challenges:
         1. Decoder graph structure is different for chat sessions. There is no way to get around this in a static graph computation framework like tensorflow. First idea is to just rebuild the structure when freezing to be appropriate for chatting. Although, in _general_ that's not the most desirable design approach, I'm a bit constrained by the static nature of TF; might be the best (or only) way.
         2. Input pipeline currently handles decoding from raw user input, which is hard to freeze. Under the hood, it just passes the raw input to a feed dict though. Should be easy to work with.
-* [__COMPLETED__] Bidirectional encoders (not decoders) in dynamic model components.
+- [ ] Bidirectional encoders (not decoders) in dynamic model components.
     * Need to make output shapes play nice with unidirectional encoders. Apparently not as simple as just calling concat.
-* Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
+- [ ] Make it easier to customize underlying RNNCell for encoder/decoder (and separately) in a config.
     * [__COMPLETED__] Low prio for now because e.g. LSTMCell and GRUCell don't output the same types of objects, which is . . . saddening. 
     * Add support for a larger variety of cells other than the current: multi-layer uni-/bi-directional LSTM/GRU cells. 
-* Beam search. Good values:
+- [ ] Beam search. Good values:
     * Beam size: 10. 
     * Length penalty: 1.0.
 * Fix bugs in candidate sampling loss from scratch function. 
