@@ -45,9 +45,13 @@ Roughly ordered by priority.
 
 ## Misc. Plots 
 
+
+### Loss Plots
 ![bidi_vs_uni](http://i.imgur.com/UiwaAtS.png)
 
-![reddit-scores](http://imgur.com/KyJJ3Un)
+
+### Comments Scores -- Reddit Visualization Notebook
+![reddit-scores](/http://i.imgur.com/KyJJ3Un.png)
 
 
 ## Architecture Goals
