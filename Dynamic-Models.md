@@ -47,6 +47,8 @@ Roughly ordered by priority.
 
 ![bidi_vs_uni](http://i.imgur.com/UiwaAtS.png)
 
+![reddit-scores](http://imgur.com/KyJJ3Un)
+
 
 ## Architecture Goals
 
