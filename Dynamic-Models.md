@@ -1,7 +1,18 @@
 __Table of Contents__
-* [TODOS](#todos)
 * [Misc. Plots](#misc-plots)
+* [TODOS](#todos)
 * [Old Plots](#old-plots)
+
+## Misc. Plots 
+
+
+### Loss Plots
+![bidi_vs_uni](http://i.imgur.com/UiwaAtS.png)
+
+
+### Comments Scores -- Reddit Visualization Notebook
+![reddit_scores](http://i.imgur.com/KyJJ3Un.png)
+
 
 ## TODOs
 
@@ -41,17 +52,6 @@ Roughly ordered by priority.
 * Residual skip connections. 
 * Look into preprocessing techniques inside [Moses repository](https://github.com/moses-smt/mosesdecoder).
 * Implement PyTorch seq2seq models, since they look way easier (bc dynamic computation). 
-
-
-## Misc. Plots 
-
-
-### Loss Plots
-![bidi_vs_uni](http://i.imgur.com/UiwaAtS.png)
-
-
-### Comments Scores -- Reddit Visualization Notebook
-![reddit_scores](http://i.imgur.com/KyJJ3Un.png)
 
 
 ## Architecture Goals
