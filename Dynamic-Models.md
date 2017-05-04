@@ -51,7 +51,7 @@ Roughly ordered by priority.
 
 
 ### Comments Scores -- Reddit Visualization Notebook
-![reddit-scores](/http://i.imgur.com/KyJJ3Un.png)
+![reddit_scores](http://i.imgur.com/KyJJ3Un.png)
 
 
 ## Architecture Goals
