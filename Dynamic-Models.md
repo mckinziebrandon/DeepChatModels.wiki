@@ -16,8 +16,9 @@ __Table of Contents__
 
 ## TODOs
 
-Roughly ordered by priority. 
-- [ ] Attention mechanism for dynamic models (completed for legacy). 
+Roughly ordered by priority.
+- [ ] Incorporate precision and recall into evaluation metrics.
+- [X] Attention mechanism for dynamic models (completed for legacy). 
     * Bahdanau (additive) seems like best choice.
     * Update: fixed compilation issue (reverted to tf r.1.1 branch while they figure out the issue I posted). 
 - [ ] Make it easier to group evaluation plots (e.g. gradients of encoder only). Right now they are only partitioned into a few groups, which can get quite large for complicated models.
